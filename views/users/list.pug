@@ -1,0 +1,27 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title= title
+    link(rel='stylesheet', href='/css/styles.css')
+  body
+    main.container
+      h1 User List (PUG)
+      p.subtitle This page is rendered with PUG.
+
+      nav.nav
+        a(href='/users') Users
+        a(href='/articles') Articles
+
+      .grid
+        each user in users
+          article.card
+            h2= user.name
+            p
+              strong Role:
+              |  #{user.role}
+            p
+              strong Email:
+              |  #{user.email}
+            a.button(href=`/users/${user.id}`) View profile

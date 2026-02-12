@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Article Details (EJS)</h1>
+      <p class="subtitle">Detailed information for a single article.</p>
+
+      <nav class="nav">
+        <a href="/articles">Back to articles</a>
+        <a href="/users">Go to users</a>
+      </nav>
+
+      <article class="card">
+        <h2><%= article.title %></h2>
+        <p><strong>ID:</strong> <%= article.id %></p>
+        <p><strong>Author:</strong> <%= article.author %></p>
+        <p><strong>Category:</strong> <%= article.category %></p>
+        <p><%= article.content %></p>
+      </article>
+    </main>
+  </body>
+</html>

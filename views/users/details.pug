@@ -1,0 +1,27 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title= title
+    link(rel='stylesheet', href='/css/styles.css')
+  body
+    main.container
+      h1 User Details (PUG)
+      p.subtitle Detailed information for a single user.
+
+      nav.nav
+        a(href='/users') Back to users
+        a(href='/articles') Go to articles
+
+      article.card
+        h2= user.name
+        p
+          strong ID:
+          |  #{user.id}
+        p
+          strong Email:
+          |  #{user.email}
+        p
+          strong Role:
+          |  #{user.role}
